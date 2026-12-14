@@ -68,6 +68,13 @@ run_bashrc() { source ~/.bashrc; }
 # Testing Parameters/Arguments
 echoTest(){ echo $1 $2 $3; }
 
+# Switching to Another Git Account (Local Repository)
+gitSwitch() {
+    git config --local user.name "New Username"
+    git config --local user.email "new@email.com"
+    echo "Git local identity configured successfully!"
+}
+
 # Updates yt-dlp
 # Requirements: yt-dlp
 updateYTDLP(){ pip3 install --upgrade yt-dlp;  }
