@@ -71,6 +71,13 @@ alias bs-temp='git clone https://github.com/peter-c0de/bs-temp; cd bs-temp; bash
 # Runs .bashrc: Must when modifing .bashrc file
 run_bashrc() { source ~/.bashrc; }
 
+# Switching to Another Git Account (Local Repository)
+gitSwitch() {
+    git config --local user.name "New Username"
+    git config --local user.email "new@email.com"
+    echo "Git local identity configured successfully!"
+}
+
 # Testing Parameters/Arguments
 echoTest(){ echo $1 $2 $3; }
 
